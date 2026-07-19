@@ -1,8 +1,12 @@
 # Graduate Statistics Portfolio
 
+[![Quality](https://github.com/grant-mccurdy/graduate-statistics-portfolio/actions/workflows/quality.yml/badge.svg)](https://github.com/grant-mccurdy/graduate-statistics-portfolio/actions/workflows/quality.yml)
+
 Curated public portfolio of graduate statistics work in R. The repo features
 two applied modeling projects selected from a private coursework archive and
 rewritten as public-safe, reviewer-facing artifacts.
+
+**[Open the methods evidence page](https://grant-mccurdy.github.io/projects/graduate-statistics-portfolio.html)** | **[Browse the skills index](docs/skills-index.md)**
 
 ## Featured Projects
 
@@ -10,6 +14,10 @@ rewritten as public-safe, reviewer-facing artifacts.
 | --- | --- | --- |
 | [Nonlinear Signal Modeling and Extrapolation](projects/nonlinear-signal-modeling/README.md) | Model family search, basis expansion, polynomial paths, Fourier regression, frequency tuning, residual diagnostics, and extrapolation checks | R script, synthetic public data, model-search tables, figures |
 | [Clinical Risk Modeling with GLMs](projects/clinical-risk-glm/README.md) | Staged logistic GLMs, repeated stratified cross-validation, log-loss selection, Brier score, AUC, calibration, thresholds, and sensitivity modeling | Sanitized public data, R script, model-comparison tables, figures |
+
+| Nonlinear signal fit | Clinical calibration |
+| --- | --- |
+| ![Fourier model fit over a synthetic nonlinear signal](figures/nonlinear_fourier_fit.png) | ![Calibration curve for the public clinical risk model](figures/clinical_calibration.png) |
 
 ## Quick Start
 
@@ -57,3 +65,11 @@ transcripts, private paths, raw assignment packets, source documents, direct
 record IDs, raw clinical text fields, and auth material.
 
 See [docs/public-safety.md](docs/public-safety.md).
+
+## Licensing
+
+- Code is available under the [MIT License](LICENSE).
+- Original documentation and generated visual content are available under [CC BY 4.0](LICENSE-CONTENT.md).
+- Original synthetic datasets are available under [CC BY 4.0](LICENSE-DATA.md).
+
+Third-party materials, trademarks, personal likenesses, and acquired source material are excluded unless explicitly stated otherwise.
